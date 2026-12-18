@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8">
+  <title>oOㅇㅇㅇ을 소개합니다Oo</title>
+  <style>
+    /*숲속의 요정님 같은 푸릇푸릇한 디자인*/
+    :root{
+      --bg: #ceeccb;
+    }
+    body {
+      margin: 0px;
+      background-color: var(--bg);
+    }
+
+    .detail {
+      display: none;
+    }
+
+    .detail.show {
+      display: block;
+    }
+
+    .cardButton {
+      width: 100%;
+    }
+
+    nav {
+      display: flex;
+      gap: 20px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    상단 인삿말
+  </header>
+  <nav>
+    목차<br>
+    <a href="#about">about</a><br>
+    <a href="#skills">skills</a><br>
+    <a href="#projects">projects</a><br>
+    <a href="#contact">Contact</a><br>
+    <a href="#footer">footer</a><br>
+
+  </nav>
+  <main>
+    <section id="about">
+      <button class="cardButton">
+        <h1>About</h1>
+        <hr>
+        <p class="detail">상세내용
+          아무 의미 없는 임시 내용입니다. 아무 의미 없는 임시 내용입니다. 아무 의미 없는 임시 내용입니다. 아무 의미 없는 임시 내용입니다. </p>
+      </button>
+    </section>
+
+    <section id="skills">
+      <button class="cardButton">
+        <h1>Skills</h1>
+        <hr>
+        <p class="detail">상세내용
+          아무 의미 없는 임시 내용입니다. 아무 의미 없는 임시 내용입니다. 아무 의미 없는 임시 내용입니다. 아무 의미 없는 임시 내용입니다. 아무 의미 없는 임시 내용입니다. 아무 의미 없는 임시
+          내용입니다. 아무 의미 없는 임시 내용입니다. 아무 의미 없는 임시 내용입니다. 아무 의미 없는 임시 내용입니다.
+        </p>
+      </button>
+    </section>
+
+    <section id="projects">
+      <button class="cardButton">
+        <h1>Projects</h1>
+        <hr>
+        <p class="detail">상세내용
+          아무 의미 없는 임시 내용입니다. 아무 의미 없는 임시 내용입니다. 아무 의미 없는 임시 내용입니다. 아무 의미 없는 임시 내용입니다. 아무 의미 없는 임시 내용입니다. 아무 의미 없는 임시
+          내용입니다. 아무 의미 없는 임시 내용입니다. 아무 의미 없는 임시 내용입니다. 아무 의미 없는 임시 내용입니다.
+        </p>
+      </button>
+    </section>
+
+    <section id="contact">
+      <button class="cardButton">
+        <h1>Contact</h1>
+        <hr>
+        <p class="detail">상세내용
+          아무 의미 없는 임시 내용입니다. 아무 의미 없는 임시 내용입니다. 아무 의미 없는 임시 내용입니다. 아무 의미 없는 임시 내용입니다. 아무 의미 없는 임시 내용입니다. 아무 의미 없는 임시
+          내용입니다. 아무 의미 없는 임시 내용입니다. 아무 의미 없는 임시 내용입니다. 아무 의미 없는 임시 내용입니다. 아무 의미 없는 임시 내용입니다. 아무 의미 없는 임시 내용입니다. 아무 의미 없는
+          임시 내용입니다. 아무 의미 없는 임시 내용입니다. 아무 의미 없는 임시 내용입니다. 아무 의미 없는 임시 내용입니다. 아무 의미 없는 임시 내용입니다. 아무 의미 없는 임시 내용입니다. 아무 의미
+          없는 임시 내용입니다.
+        </p>
+      </button>
+    </section>
+
+  </main>
+
+  <footer>
+    
+    <section id="footer">
+    하단내용<br>
+    세부사항이나 기타 링크나
+    </section>
+  </footer>
+
+
+  <script>
+    const cards = document.querySelectorAll('.cardButton');
+
+    cards.forEach((card) => {
+      card.addEventListener('click', () => {
+        card.querySelector('.detail').classList.toggle('show');
+      });
+    });
+
+
+  </script>
+</body>
+
+</html>
