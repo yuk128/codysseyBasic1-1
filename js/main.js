@@ -10,9 +10,9 @@ const CONFIG = {
   GITHUB_USERNAME: 'yuk128',
   FORMSPREE_ENDPOINT: '',                 // (선택) Formspree 폼 주소 예: https://formspree.io/f/abcdwxyz. 비워두면 전송 없이 성공 메시지만 표시
   TYPING_PHRASES: [
-    '그림도 그리고, 코드도 쓰는 취미 부자 개발자입니다.',
-    '만드는 건 뭐든 좋아하는 창작형 개발자입니다.',
-    '취미로 쌓은 감각을 화면에 옮기는 개발자입니다.',
+    '그림도 그리고, 코드도 쓰는 취미 부자 대학생입니다.',
+    '만드는 건 뭐든 좋아하는 취미부자 예술가 입니다.',
+    '개인 프로젝트를 만드는 것을 즐기는 어린 개발자입니다.',
   ],
   SCROLL_TOP_THRESHOLD: 300,
   NAV_SCROLL_THRESHOLD: 60,
